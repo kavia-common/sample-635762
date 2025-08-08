@@ -1,0 +1,420 @@
+2025-08-08 19:05:54,756 - Knowledge - INFO - Redis support added with prefix knowledge:b2875v1:
+2025-08-08 19:05:54,789 - Knowledge - INFO - load persisted knowledge: begin
+2025-08-08 19:05:54,789 - Knowledge - INFO - load persisted knowledge: end
+2025-08-08 19:05:54,789 - Knowledge - INFO - load persisted docinfo: begin
+2025-08-08 19:05:54,790 - Knowledge - INFO - load persisted docinfo: end
+2025-08-08 19:05:55,151 - Knowledge - INFO - worker kw1 created with dedicated MongoDB connection (total: 1)
+2025-08-08 19:05:55,152 - Knowledge - INFO - knowledge worker kw1 start
+2025-08-08 19:05:55,152 - Knowledge - INFO - worker kw1 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/pom.xml from ingest queue
+2025-08-08 19:05:55,163 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/pom.xml
+2025-08-08 19:05:55,164 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:05:55,164 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:05:55,164 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/pom.xml
+2025-08-08 19:05:55,211 - Knowledge - INFO - adding /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/pom.xml to ingest queue
+2025-08-08 19:05:55,211 - Knowledge - INFO - worker kw1 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/CalculatorTest.java from ingest queue
+2025-08-08 19:05:55,219 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/CalculatorTest.java
+2025-08-08 19:05:55,220 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:05:55,220 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:05:55,220 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/CalculatorTest.java
+2025-08-08 19:05:55,265 - Knowledge - INFO - adding /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/CalculatorTest.java to ingest queue
+2025-08-08 19:05:55,266 - Knowledge - INFO - worker kw1 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/AbstractOperationTest.java from ingest queue
+2025-08-08 19:05:55,274 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/AbstractOperationTest.java
+2025-08-08 19:05:55,274 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:05:55,274 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:05:55,274 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/AbstractOperationTest.java
+2025-08-08 19:05:55,320 - Knowledge - INFO - adding /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/AbstractOperationTest.java to ingest queue
+2025-08-08 19:05:55,320 - Knowledge - INFO - worker kw1 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/MinusTest.java from ingest queue
+2025-08-08 19:05:55,328 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/MinusTest.java
+2025-08-08 19:05:55,329 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:05:55,329 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:05:55,329 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/MinusTest.java
+2025-08-08 19:05:55,375 - Knowledge - INFO - adding /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/MinusTest.java to ingest queue
+2025-08-08 19:05:55,375 - Knowledge - INFO - worker kw1 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/EqualsTest.java from ingest queue
+2025-08-08 19:05:55,384 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/EqualsTest.java
+2025-08-08 19:05:55,384 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:05:55,384 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:05:55,384 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/EqualsTest.java
+2025-08-08 19:05:55,430 - Knowledge - INFO - adding /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/EqualsTest.java to ingest queue
+2025-08-08 19:05:55,430 - Knowledge - INFO - worker kw1 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/SquareTest.java from ingest queue
+2025-08-08 19:05:55,432 - Knowledge - INFO - worker kw2 created with dedicated MongoDB connection (total: 2)
+2025-08-08 19:05:55,433 - Knowledge - INFO - knowledge worker kw2 start
+2025-08-08 19:05:55,433 - Knowledge - INFO - worker kw2 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/PlusTest.java from ingest queue
+2025-08-08 19:05:55,439 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/SquareTest.java
+2025-08-08 19:05:55,440 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:05:55,440 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:05:55,440 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/SquareTest.java
+2025-08-08 19:05:55,441 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/PlusTest.java
+2025-08-08 19:05:55,486 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:05:55,486 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:05:55,487 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/PlusTest.java
+2025-08-08 19:05:55,533 - Knowledge - INFO - adding /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/SquareTest.java to ingest queue
+2025-08-08 19:05:55,533 - Knowledge - INFO - adding /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/PlusTest.java to ingest queue
+2025-08-08 19:05:55,534 - Knowledge - INFO - worker kw2 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/OperationsTest.java from ingest queue
+2025-08-08 19:05:55,534 - Knowledge - INFO - worker kw1 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/pom.xml from ingest queue
+2025-08-08 19:05:55,544 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/OperationsTest.java
+2025-08-08 19:05:55,545 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:05:55,545 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:05:55,545 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/OperationsTest.java
+2025-08-08 19:05:55,546 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/pom.xml
+2025-08-08 19:05:55,590 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:05:55,590 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:05:55,590 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/pom.xml
+2025-08-08 19:05:55,636 - Knowledge - INFO - adding /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/OperationsTest.java to ingest queue
+2025-08-08 19:05:55,636 - Knowledge - INFO - worker kw2 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/pom.xml from ingest queue
+2025-08-08 19:05:55,637 - Knowledge - INFO - adding /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/pom.xml to ingest queue
+2025-08-08 19:05:55,637 - Knowledge - INFO - worker kw1 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/ui/swing/CalculatorUI.java from ingest queue
+2025-08-08 19:05:55,647 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/pom.xml
+2025-08-08 19:05:55,647 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:05:55,647 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:05:55,647 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/pom.xml
+2025-08-08 19:05:55,649 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/ui/swing/CalculatorUI.java
+2025-08-08 19:05:55,692 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:05:55,692 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:05:55,692 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/ui/swing/CalculatorUI.java
+2025-08-08 19:05:55,692 - Knowledge - INFO - adding /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/pom.xml to ingest queue
+2025-08-08 19:05:55,693 - Knowledge - INFO - worker kw2 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/ui/swt/CalculatorUI.java from ingest queue
+2025-08-08 19:05:55,705 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/ui/swt/CalculatorUI.java
+2025-08-08 19:05:55,742 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:05:55,742 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:05:55,742 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/ui/swt/CalculatorUI.java
+2025-08-08 19:05:55,765 - Knowledge - INFO - worker kw3 created with dedicated MongoDB connection (total: 3)
+2025-08-08 19:05:55,766 - Knowledge - INFO - knowledge worker kw3 start
+2025-08-08 19:05:55,791 - Knowledge - INFO - adding /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/ui/swing/CalculatorUI.java to ingest queue
+2025-08-08 19:05:55,791 - Knowledge - INFO - worker kw1 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/Calculator.java from ingest queue
+2025-08-08 19:05:55,792 - Knowledge - INFO - worker kw3 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/TextProvider.java from ingest queue
+2025-08-08 19:05:55,792 - Knowledge - INFO - adding /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/ui/swt/CalculatorUI.java to ingest queue
+2025-08-08 19:05:55,792 - Knowledge - INFO - worker kw2 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/AbstractOperation.java from ingest queue
+2025-08-08 19:05:55,803 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/TextProvider.java
+2025-08-08 19:05:55,803 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:05:55,803 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:05:55,803 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/TextProvider.java
+2025-08-08 19:05:55,804 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/Calculator.java
+2025-08-08 19:05:55,815 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/AbstractOperation.java
+2025-08-08 19:05:55,852 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:05:55,852 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:05:55,852 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/Calculator.java
+2025-08-08 19:05:55,852 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:05:55,852 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:05:55,852 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/AbstractOperation.java
+2025-08-08 19:05:55,901 - Knowledge - INFO - adding /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/TextProvider.java to ingest queue
+2025-08-08 19:05:55,947 - Knowledge - INFO - adding /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/Calculator.java to ingest queue
+2025-08-08 19:05:55,947 - Knowledge - INFO - worker kw1 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Divide.java from ingest queue
+2025-08-08 19:05:55,948 - Knowledge - INFO - worker kw3 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Equals.java from ingest queue
+2025-08-08 19:05:55,949 - Knowledge - INFO - adding /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/AbstractOperation.java to ingest queue
+2025-08-08 19:05:55,949 - Knowledge - INFO - worker kw2 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Minus.java from ingest queue
+2025-08-08 19:05:55,957 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Divide.java
+2025-08-08 19:05:55,957 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:05:55,957 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:05:55,957 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Divide.java
+2025-08-08 19:05:55,962 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Minus.java
+2025-08-08 19:05:55,963 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Equals.java
+2025-08-08 19:05:56,006 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:05:56,006 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:05:56,006 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Minus.java
+2025-08-08 19:05:56,006 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:05:56,006 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:05:56,006 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Equals.java
+2025-08-08 19:05:56,051 - Knowledge - INFO - adding /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Divide.java to ingest queue
+2025-08-08 19:05:56,052 - Knowledge - INFO - worker kw1 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Plus.java from ingest queue
+2025-08-08 19:05:56,052 - Knowledge - INFO - adding /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Minus.java to ingest queue
+2025-08-08 19:05:56,052 - Knowledge - INFO - worker kw2 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Square.java from ingest queue
+2025-08-08 19:05:56,067 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Plus.java
+2025-08-08 19:05:56,069 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Square.java
+2025-08-08 19:05:56,102 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:05:56,102 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:05:56,102 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Plus.java
+2025-08-08 19:05:56,102 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:05:56,102 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:05:56,103 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Square.java
+2025-08-08 19:05:56,148 - Knowledge - INFO - adding /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Equals.java to ingest queue
+2025-08-08 19:05:56,148 - Knowledge - INFO - worker kw3 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/BinaryOperation.java from ingest queue
+2025-08-08 19:05:56,148 - Knowledge - INFO - adding /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Plus.java to ingest queue
+2025-08-08 19:05:56,148 - Knowledge - INFO - worker kw1 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/Operation.java from ingest queue
+2025-08-08 19:05:56,159 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/BinaryOperation.java
+2025-08-08 19:05:56,164 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/Operation.java
+2025-08-08 19:05:56,175 - Knowledge - INFO - worker kw4 created with dedicated MongoDB connection (total: 4)
+2025-08-08 19:05:56,176 - Knowledge - INFO - knowledge worker kw4 start
+2025-08-08 19:05:56,202 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:05:56,202 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:05:56,202 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/BinaryOperation.java
+2025-08-08 19:05:56,202 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:05:56,202 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:05:56,202 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/Operation.java
+2025-08-08 19:05:56,202 - Knowledge - INFO - worker kw4 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/UnaryOperation.java from ingest queue
+2025-08-08 19:05:56,213 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/UnaryOperation.java
+2025-08-08 19:05:56,254 - Knowledge - INFO - adding /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Square.java to ingest queue
+2025-08-08 19:05:56,255 - Knowledge - INFO - worker kw2 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/Operations.java from ingest queue
+2025-08-08 19:05:56,265 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/Operations.java
+2025-08-08 19:05:56,304 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:05:56,304 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:05:56,304 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/UnaryOperation.java
+2025-08-08 19:05:56,305 - Knowledge - INFO - adding /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/BinaryOperation.java to ingest queue
+2025-08-08 19:05:56,305 - Knowledge - INFO - worker kw3 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/pom.xml from ingest queue
+2025-08-08 19:05:56,305 - Knowledge - INFO - Thread kw3 - File pom.xml - Remaining files in queue: 20
+2025-08-08 19:05:56,305 - Knowledge - INFO - start ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/pom.xml
+2025-08-08 19:05:56,305 - Knowledge - INFO - Fast-track processing for simple file: /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/pom.xml
+2025-08-08 19:05:56,305 - Knowledge - INFO - done fast ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/pom.xml
+2025-08-08 19:05:56,306 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/pom.xml
+2025-08-08 19:05:56,353 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:05:56,353 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:05:56,353 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/Operations.java
+2025-08-08 19:05:56,353 - Knowledge - INFO - adding /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/Operation.java to ingest queue
+2025-08-08 19:05:56,354 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:05:56,354 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:05:56,354 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/pom.xml
+2025-08-08 19:05:56,402 - Knowledge - INFO - adding /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/UnaryOperation.java to ingest queue
+2025-08-08 19:05:56,403 - Knowledge - INFO - worker kw1 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/CalculatorTest.java from ingest queue
+2025-08-08 19:05:56,403 - Knowledge - INFO - Thread kw1 - File CalculatorTest.java - Remaining files in queue: 21
+2025-08-08 19:05:56,403 - Knowledge - INFO - start ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/CalculatorTest.java
+2025-08-08 19:05:56,460 - Knowledge - INFO - worker kw3 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/AbstractOperationTest.java from ingest queue
+2025-08-08 19:05:56,460 - Knowledge - INFO - Thread kw3 - File AbstractOperationTest.java - Remaining files in queue: 20
+2025-08-08 19:05:56,460 - Knowledge - INFO - start ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/AbstractOperationTest.java
+2025-08-08 19:05:56,461 - Knowledge - INFO - worker kw4 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/MinusTest.java from ingest queue
+2025-08-08 19:05:56,461 - Knowledge - INFO - Thread kw4 - File MinusTest.java - Remaining files in queue: 19
+2025-08-08 19:05:56,462 - Knowledge - INFO - start ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/MinusTest.java
+2025-08-08 19:05:56,462 - Knowledge - INFO - adding /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/Operations.java to ingest queue
+2025-08-08 19:05:56,462 - Knowledge - INFO - worker kw2 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/EqualsTest.java from ingest queue
+2025-08-08 19:05:56,462 - Knowledge - INFO - Thread kw2 - File EqualsTest.java - Remaining files in queue: 19
+2025-08-08 19:05:56,462 - Knowledge - INFO - start ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/EqualsTest.java
+2025-08-08 19:05:56,471 - Knowledge - INFO - worker kw5 created with dedicated MongoDB connection (total: 5)
+2025-08-08 19:05:56,471 - Knowledge - INFO - knowledge worker kw5 start
+2025-08-08 19:05:56,477 - Knowledge - INFO - worker kw5 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/SquareTest.java from ingest queue
+2025-08-08 19:05:56,478 - Knowledge - INFO - Thread kw5 - File SquareTest.java - Remaining files in queue: 18
+2025-08-08 19:05:56,478 - Knowledge - INFO - start ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/SquareTest.java
+2025-08-08 19:05:56,766 - Knowledge - INFO - worker kw6 created with dedicated MongoDB connection (total: 6)
+2025-08-08 19:05:56,766 - Knowledge - INFO - knowledge worker kw6 start
+2025-08-08 19:05:56,766 - Knowledge - INFO - worker kw6 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/PlusTest.java from ingest queue
+2025-08-08 19:05:56,767 - Knowledge - INFO - Thread kw6 - File PlusTest.java - Remaining files in queue: 17
+2025-08-08 19:05:56,767 - Knowledge - INFO - start ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/PlusTest.java
+2025-08-08 19:05:57,118 - Knowledge - INFO - worker kw7 created with dedicated MongoDB connection (total: 7)
+2025-08-08 19:05:57,119 - Knowledge - INFO - knowledge worker kw7 start
+2025-08-08 19:05:57,120 - Knowledge - INFO - worker kw7 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/OperationsTest.java from ingest queue
+2025-08-08 19:05:57,120 - Knowledge - INFO - Thread kw7 - File OperationsTest.java - Remaining files in queue: 16
+2025-08-08 19:05:57,120 - Knowledge - INFO - start ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/OperationsTest.java
+2025-08-08 19:05:57,413 - Knowledge - INFO - worker kw8 created with dedicated MongoDB connection (total: 8)
+2025-08-08 19:05:57,414 - Knowledge - INFO - knowledge worker kw8 start
+2025-08-08 19:05:57,414 - Knowledge - INFO - worker kw8 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/pom.xml from ingest queue
+2025-08-08 19:05:57,414 - Knowledge - INFO - Thread kw8 - File pom.xml - Remaining files in queue: 15
+2025-08-08 19:05:57,414 - Knowledge - INFO - start ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/pom.xml
+2025-08-08 19:05:57,415 - Knowledge - INFO - Fast-track processing for simple file: /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/pom.xml
+2025-08-08 19:05:57,415 - Knowledge - INFO - done fast ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/pom.xml
+2025-08-08 19:05:57,415 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/pom.xml
+2025-08-08 19:05:57,415 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:05:57,415 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:05:57,415 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/pom.xml
+2025-08-08 19:05:57,473 - Knowledge - INFO - worker kw8 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/pom.xml from ingest queue
+2025-08-08 19:05:57,473 - Knowledge - INFO - Thread kw8 - File pom.xml - Remaining files in queue: 14
+2025-08-08 19:05:57,473 - Knowledge - INFO - start ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/pom.xml
+2025-08-08 19:05:57,473 - Knowledge - INFO - Fast-track processing for simple file: /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/pom.xml
+2025-08-08 19:05:57,473 - Knowledge - INFO - done fast ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/pom.xml
+2025-08-08 19:05:57,473 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/pom.xml
+2025-08-08 19:05:57,473 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:05:57,473 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:05:57,473 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/pom.xml
+2025-08-08 19:05:57,530 - Knowledge - INFO - worker kw8 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/ui/swing/CalculatorUI.java from ingest queue
+2025-08-08 19:05:57,531 - Knowledge - INFO - Thread kw8 - File CalculatorUI.java - Remaining files in queue: 13
+2025-08-08 19:05:57,531 - Knowledge - INFO - start ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/ui/swing/CalculatorUI.java
+2025-08-08 19:05:57,705 - Knowledge - INFO - worker kw9 created with dedicated MongoDB connection (total: 9)
+2025-08-08 19:05:57,706 - Knowledge - INFO - knowledge worker kw9 start
+2025-08-08 19:05:57,708 - Knowledge - INFO - worker kw9 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/ui/swt/CalculatorUI.java from ingest queue
+2025-08-08 19:05:57,708 - Knowledge - INFO - Thread kw9 - File CalculatorUI.java - Remaining files in queue: 12
+2025-08-08 19:05:57,708 - Knowledge - INFO - start ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/ui/swt/CalculatorUI.java
+2025-08-08 19:05:57,999 - Knowledge - INFO - worker kw10 created with dedicated MongoDB connection (total: 10)
+2025-08-08 19:05:58,000 - Knowledge - INFO - knowledge worker kw10 start
+2025-08-08 19:05:58,000 - Knowledge - INFO - worker kw10 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/TextProvider.java from ingest queue
+2025-08-08 19:05:58,000 - Knowledge - INFO - Thread kw10 - File TextProvider.java - Remaining files in queue: 11
+2025-08-08 19:05:58,000 - Knowledge - INFO - start ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/TextProvider.java
+2025-08-08 19:05:58,293 - Knowledge - INFO - worker kw11 created with dedicated MongoDB connection (total: 11)
+2025-08-08 19:05:58,296 - Knowledge - INFO - knowledge worker kw11 start
+2025-08-08 19:05:58,297 - Knowledge - INFO - worker kw11 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/Calculator.java from ingest queue
+2025-08-08 19:05:58,297 - Knowledge - INFO - Thread kw11 - File Calculator.java - Remaining files in queue: 10
+2025-08-08 19:05:58,297 - Knowledge - INFO - start ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/Calculator.java
+2025-08-08 19:05:58,589 - Knowledge - INFO - worker kw12 created with dedicated MongoDB connection (total: 12)
+2025-08-08 19:05:58,591 - Knowledge - INFO - knowledge worker kw12 start
+2025-08-08 19:05:58,592 - Knowledge - INFO - worker kw12 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/AbstractOperation.java from ingest queue
+2025-08-08 19:05:58,592 - Knowledge - INFO - Thread kw12 - File AbstractOperation.java - Remaining files in queue: 9
+2025-08-08 19:05:58,592 - Knowledge - INFO - start ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/AbstractOperation.java
+2025-08-08 19:05:58,889 - Knowledge - INFO - worker kw13 created with dedicated MongoDB connection (total: 13)
+2025-08-08 19:05:58,894 - Knowledge - INFO - knowledge worker kw13 start
+2025-08-08 19:05:58,897 - Knowledge - INFO - worker kw13 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Divide.java from ingest queue
+2025-08-08 19:05:58,897 - Knowledge - INFO - Thread kw13 - File Divide.java - Remaining files in queue: 8
+2025-08-08 19:05:58,897 - Knowledge - INFO - start ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Divide.java
+2025-08-08 19:05:58,898 - Knowledge - INFO - Fast-track processing for simple file: /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Divide.java
+2025-08-08 19:05:58,898 - Knowledge - INFO - done fast ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Divide.java
+2025-08-08 19:05:58,898 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Divide.java
+2025-08-08 19:05:58,899 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:05:58,899 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:05:58,899 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Divide.java
+2025-08-08 19:05:58,959 - Knowledge - INFO - worker kw13 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Minus.java from ingest queue
+2025-08-08 19:05:58,959 - Knowledge - INFO - Thread kw13 - File Minus.java - Remaining files in queue: 7
+2025-08-08 19:05:58,960 - Knowledge - INFO - start ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Minus.java
+2025-08-08 19:05:59,203 - Knowledge - INFO - worker kw14 created with dedicated MongoDB connection (total: 14)
+2025-08-08 19:05:59,204 - Knowledge - INFO - knowledge worker kw14 start
+2025-08-08 19:05:59,206 - Knowledge - INFO - worker kw14 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Equals.java from ingest queue
+2025-08-08 19:05:59,206 - Knowledge - INFO - Thread kw14 - File Equals.java - Remaining files in queue: 6
+2025-08-08 19:05:59,206 - Knowledge - INFO - start ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Equals.java
+2025-08-08 19:05:59,320 - Knowledge - INFO - done ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/OperationsTest.java
+2025-08-08 19:05:59,320 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/OperationsTest.java
+2025-08-08 19:05:59,320 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:05:59,320 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:05:59,320 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/OperationsTest.java
+2025-08-08 19:05:59,389 - Knowledge - INFO - worker kw7 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Plus.java from ingest queue
+2025-08-08 19:05:59,390 - Knowledge - INFO - Thread kw7 - File Plus.java - Remaining files in queue: 5
+2025-08-08 19:05:59,390 - Knowledge - INFO - start ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Plus.java
+2025-08-08 19:05:59,519 - Knowledge - INFO - worker kw15 created with dedicated MongoDB connection (total: 15)
+2025-08-08 19:05:59,520 - Knowledge - INFO - knowledge worker kw15 start
+2025-08-08 19:05:59,524 - Knowledge - INFO - worker kw15 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Square.java from ingest queue
+2025-08-08 19:05:59,524 - Knowledge - INFO - Thread kw15 - File Square.java - Remaining files in queue: 4
+2025-08-08 19:05:59,524 - Knowledge - INFO - start ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Square.java
+2025-08-08 19:05:59,813 - Knowledge - INFO - worker kw16 created with dedicated MongoDB connection (total: 16)
+2025-08-08 19:05:59,814 - Knowledge - INFO - knowledge worker kw16 start
+2025-08-08 19:05:59,814 - Knowledge - INFO - worker kw16 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/BinaryOperation.java from ingest queue
+2025-08-08 19:05:59,814 - Knowledge - INFO - Thread kw16 - File BinaryOperation.java - Remaining files in queue: 3
+2025-08-08 19:05:59,814 - Knowledge - INFO - start ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/BinaryOperation.java
+2025-08-08 19:06:00,126 - Knowledge - INFO - worker kw17 created with dedicated MongoDB connection (total: 17)
+2025-08-08 19:06:00,128 - Knowledge - INFO - knowledge worker kw17 start
+2025-08-08 19:06:00,131 - Knowledge - INFO - worker kw17 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/Operation.java from ingest queue
+2025-08-08 19:06:00,131 - Knowledge - INFO - Thread kw17 - File Operation.java - Remaining files in queue: 2
+2025-08-08 19:06:00,131 - Knowledge - INFO - start ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/Operation.java
+2025-08-08 19:06:00,418 - Knowledge - INFO - worker kw18 created with dedicated MongoDB connection (total: 18)
+2025-08-08 19:06:00,418 - Knowledge - INFO - knowledge worker kw18 start
+2025-08-08 19:06:00,419 - Knowledge - INFO - worker kw18 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/UnaryOperation.java from ingest queue
+2025-08-08 19:06:00,419 - Knowledge - INFO - Thread kw18 - File UnaryOperation.java - Remaining files in queue: 1
+2025-08-08 19:06:00,419 - Knowledge - INFO - start ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/UnaryOperation.java
+2025-08-08 19:06:00,711 - Knowledge - INFO - worker kw19 created with dedicated MongoDB connection (total: 19)
+2025-08-08 19:06:00,711 - Knowledge - INFO - knowledge worker kw19 start
+2025-08-08 19:06:00,712 - Knowledge - INFO - worker kw19 pull /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/Operations.java from ingest queue
+2025-08-08 19:06:00,712 - Knowledge - INFO - Thread kw19 - File Operations.java - Remaining files in queue: 0
+2025-08-08 19:06:00,712 - Knowledge - INFO - start ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/Operations.java
+2025-08-08 19:06:01,012 - Knowledge - INFO - worker kw20 created with dedicated MongoDB connection (total: 20)
+2025-08-08 19:06:01,012 - Knowledge - INFO - knowledge worker kw20 start
+2025-08-08 19:06:01,324 - Knowledge - WARNING - High connection count: 21 connections active
+2025-08-08 19:06:01,324 - Knowledge - INFO - worker kw21 created with dedicated MongoDB connection (total: 21)
+2025-08-08 19:06:01,326 - Knowledge - INFO - knowledge worker kw21 start
+2025-08-08 19:06:01,620 - Knowledge - WARNING - High connection count: 22 connections active
+2025-08-08 19:06:01,620 - Knowledge - INFO - worker kw22 created with dedicated MongoDB connection (total: 22)
+2025-08-08 19:06:01,620 - Knowledge - INFO - knowledge worker kw22 start
+2025-08-08 19:06:01,913 - Knowledge - WARNING - High connection count: 23 connections active
+2025-08-08 19:06:01,913 - Knowledge - INFO - worker kw23 created with dedicated MongoDB connection (total: 23)
+2025-08-08 19:06:01,914 - Knowledge - INFO - knowledge worker kw23 start
+2025-08-08 19:06:02,207 - Knowledge - WARNING - High connection count: 24 connections active
+2025-08-08 19:06:02,207 - Knowledge - INFO - worker kw24 created with dedicated MongoDB connection (total: 24)
+2025-08-08 19:06:02,208 - Knowledge - INFO - knowledge worker kw24 start
+2025-08-08 19:06:02,997 - Knowledge - INFO - done ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/AbstractOperationTest.java
+2025-08-08 19:06:02,998 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/AbstractOperationTest.java
+2025-08-08 19:06:03,002 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:06:03,002 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:06:03,002 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/AbstractOperationTest.java
+2025-08-08 19:06:03,232 - Knowledge - INFO - done ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/EqualsTest.java
+2025-08-08 19:06:03,232 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/EqualsTest.java
+2025-08-08 19:06:04,144 - Knowledge - INFO - persist search terms embedding for org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/AbstractOperationTest.java
+2025-08-08 19:06:04,153 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:06:04,153 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:06:04,153 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/EqualsTest.java
+2025-08-08 19:06:04,424 - Knowledge - INFO - done ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/TextProvider.java
+2025-08-08 19:06:04,424 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/TextProvider.java
+2025-08-08 19:06:04,621 - Knowledge - INFO - done ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/AbstractOperation.java
+2025-08-08 19:06:04,621 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/AbstractOperation.java
+2025-08-08 19:06:04,881 - Knowledge - INFO - done ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/SquareTest.java
+2025-08-08 19:06:04,882 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/SquareTest.java
+2025-08-08 19:06:05,041 - Knowledge - INFO - persist search terms embedding for org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/EqualsTest.java
+2025-08-08 19:06:05,050 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:06:05,050 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:06:05,050 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/TextProvider.java
+2025-08-08 19:06:05,382 - Knowledge - INFO - done ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/Operation.java
+2025-08-08 19:06:05,384 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/Operation.java
+2025-08-08 19:06:05,652 - Knowledge - INFO - done ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Equals.java
+2025-08-08 19:06:05,652 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Equals.java
+2025-08-08 19:06:05,774 - Knowledge - INFO - done ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/UnaryOperation.java
+2025-08-08 19:06:05,774 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/UnaryOperation.java
+2025-08-08 19:06:05,817 - Knowledge - INFO - done ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/BinaryOperation.java
+2025-08-08 19:06:05,817 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/BinaryOperation.java
+2025-08-08 19:06:05,822 - Knowledge - INFO - persist search terms embedding for org.eclipse.example.calc/src/org/eclipse/example/calc/internal/TextProvider.java
+2025-08-08 19:06:05,840 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:06:05,840 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:06:05,840 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/SquareTest.java
+2025-08-08 19:06:05,845 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:06:05,845 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:06:05,845 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/Operation.java
+2025-08-08 19:06:05,848 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:06:05,848 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:06:05,848 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/UnaryOperation.java
+2025-08-08 19:06:05,851 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:06:05,851 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:06:05,851 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/BinaryOperation.java
+2025-08-08 19:06:05,855 - Knowledge - INFO - done ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/PlusTest.java
+2025-08-08 19:06:05,855 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/PlusTest.java
+2025-08-08 19:06:05,860 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:06:05,860 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:06:05,860 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/AbstractOperation.java
+2025-08-08 19:06:05,868 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:06:05,868 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:06:05,868 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Equals.java
+2025-08-08 19:06:05,948 - Knowledge - INFO - done ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Minus.java
+2025-08-08 19:06:05,948 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Minus.java
+2025-08-08 19:06:06,158 - Knowledge - INFO - done ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Square.java
+2025-08-08 19:06:06,158 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Square.java
+2025-08-08 19:06:06,412 - Knowledge - INFO - done ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/CalculatorTest.java
+2025-08-08 19:06:06,412 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/CalculatorTest.java
+2025-08-08 19:06:06,634 - Knowledge - INFO - done ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/MinusTest.java
+2025-08-08 19:06:06,634 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/MinusTest.java
+2025-08-08 19:06:06,639 - Knowledge - INFO - done ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Plus.java
+2025-08-08 19:06:06,639 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Plus.java
+2025-08-08 19:06:06,917 - Knowledge - INFO - done ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/ui/swing/CalculatorUI.java
+2025-08-08 19:06:06,917 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/ui/swing/CalculatorUI.java
+2025-08-08 19:06:06,935 - Knowledge - INFO - persist search terms embedding for org.eclipse.example.calc/src/org/eclipse/example/calc/Operation.java
+2025-08-08 19:06:06,937 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:06:06,937 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:06:06,937 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/PlusTest.java
+2025-08-08 19:06:07,450 - Knowledge - INFO - persist search terms embedding for org.eclipse.example.calc/src/org/eclipse/example/calc/UnaryOperation.java
+2025-08-08 19:06:07,895 - Knowledge - INFO - persist search terms embedding for org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Equals.java
+2025-08-08 19:06:07,896 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:06:07,896 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:06:07,896 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Square.java
+2025-08-08 19:06:07,896 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:06:07,896 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:06:07,896 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/CalculatorTest.java
+2025-08-08 19:06:07,896 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:06:07,896 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:06:07,896 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/MinusTest.java
+2025-08-08 19:06:07,897 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:06:07,897 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:06:07,897 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Plus.java
+2025-08-08 19:06:07,897 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:06:07,897 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:06:07,897 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/ui/swing/CalculatorUI.java
+2025-08-08 19:06:08,071 - Knowledge - INFO - done ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/Operations.java
+2025-08-08 19:06:08,071 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/Operations.java
+2025-08-08 19:06:09,535 - Knowledge - INFO - persist search terms embedding for org.eclipse.example.calc/src/org/eclipse/example/calc/BinaryOperation.java
+2025-08-08 19:06:10,002 - Knowledge - INFO - done ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/Calculator.java
+2025-08-08 19:06:10,003 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/Calculator.java
+2025-08-08 19:06:10,167 - Knowledge - INFO - persist search terms embedding for org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/MinusTest.java
+2025-08-08 19:06:10,711 - Knowledge - INFO - persist search terms embedding for org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/AbstractOperation.java
+2025-08-08 19:06:10,712 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:06:10,712 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:06:10,712 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Minus.java
+2025-08-08 19:06:11,217 - Knowledge - INFO - persist search terms embedding for org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Square.java
+2025-08-08 19:06:11,218 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:06:11,218 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:06:11,218 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/Operations.java
+2025-08-08 19:06:11,735 - Knowledge - INFO - persist search terms embedding for org.eclipse.example.calc/src/org/eclipse/example/calc/internal/ui/swing/CalculatorUI.java
+2025-08-08 19:06:12,274 - Knowledge - INFO - persist search terms embedding for org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Minus.java
+2025-08-08 19:06:12,833 - Knowledge - INFO - persist search terms embedding for org.eclipse.example.calc/src/org/eclipse/example/calc/Operations.java
+2025-08-08 19:06:13,615 - Knowledge - INFO - persist search terms embedding for org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/PlusTest.java
+2025-08-08 19:06:14,166 - Knowledge - INFO - persist search terms embedding for org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/CalculatorTest.java
+2025-08-08 19:06:15,842 - Knowledge - INFO - persist search terms embedding for org.eclipse.example.calc/src/org/eclipse/example/calc/internal/operations/Plus.java
+2025-08-08 19:06:15,842 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:06:15,842 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:06:15,842 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/Calculator.java
+2025-08-08 19:06:16,255 - Knowledge - INFO - persist search terms embedding for org.eclipse.example.calc/src/org/eclipse/example/calc/internal/Calculator.java
+2025-08-08 19:06:16,380 - Knowledge - INFO - done ingest for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/ui/swt/CalculatorUI.java
+2025-08-08 19:06:16,380 - Knowledge - INFO - process ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/ui/swt/CalculatorUI.java
+2025-08-08 19:06:17,866 - Knowledge - INFO - persist search terms embedding for org.eclipse.example.calc.test/tst/org/eclipse/example/calc/internal/operations/SquareTest.java
+2025-08-08 19:06:17,867 - Knowledge - INFO - Found code-base-name: https://github.com/kavia-common/sample-635762.git:kavia-master
+2025-08-08 19:06:17,867 - Knowledge - INFO - Found code_base: <app.utils.kg_build.knowledge.KnowledgeCodeBase object at 0x7cb154224990>
+2025-08-08 19:06:17,867 - Knowledge - INFO - persist ingested knowledge for /home/raja/kavia-ai/graphnode-backend-api/data/T0005/635762/b2875v1/sample-635762/org.eclipse.example.calc/src/org/eclipse/example/calc/internal/ui/swt/CalculatorUI.java
+2025-08-08 19:06:20,066 - Knowledge - INFO - persist search terms embedding for org.eclipse.example.calc/src/org/eclipse/example/calc/internal/ui/swt/CalculatorUI.java
+2025-08-08 19:06:20,068 - Knowledge - INFO - Knowledge creation complete
+2025-08-08 19:06:20,486 - Knowledge - INFO - Updating org costs, total cost: 0.0055194
+2025-08-08 19:06:27,253 - Knowledge - INFO - Saving knowledge to Redis...
+2025-08-08 19:06:27,260 - Knowledge - INFO - Knowledge saved to Redis successfully
